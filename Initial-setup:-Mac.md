@@ -10,6 +10,12 @@ We will use a tool called `rbenv` to install Ruby. This is good practice as it a
 
     brew install rbenv ruby-build
 
+To activate `rbenv`, run the command
+
+    rbenv init
+
+and follow the instructions that come up. Depending on the shell you use, it will ask you to insert some code at the end of your shell configuration. 
+
 And then install Ruby 2.6.5 with 
 
     rbenv install 2.6.5
